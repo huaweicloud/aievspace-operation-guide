@@ -2038,6 +2038,46 @@ select status, count(*) as cnt, sum(amount) as total from orders group by status
       <div class="cl-layout">
         <div class="changelog">
            <!-- CHANGELOG:START -->
+          <div class="cl-month" data-month="2026-12" id="cl-v2026-12">
+            <h3 class="cl-month-h">2026年12月</h3>
+            <div class="cl-ver" data-version="v1.31.0">
+              <div class="cl-month-date">2026-12-01 · v1.31.0</div>
+              <div class="cl-cat">
+                <div class="cl-cat-h">特性更新</div>
+                <ul class="cl-list">
+                <li>
+                  <span class="cl-tag">AIShell</span><div class="cl-t">hwcloud 升级至 v0.0.1-alpha.36</div>
+                  <div class="cl-d">新增 MCP 转发请求头配置项，优化上下文结构，提升模型缓存命中率。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">鸿蒙开发实践中心升级至 1.0.6</div>
+                  <div class="cl-d">设置页面新增升级按钮，可直接升级作业环境版本，同时限制用户通过智能体直接购买云资源。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">AIShell</span><div class="cl-t">设置页面支持设置默认模型</div>
+                  <div class="cl-d">新建会话时自动使用该模型，减少重复选择操作。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">多组件升级后支持同步默认模型设置</div>
+                  <div class="cl-d">涉及组件包括 CodeArts 1.0.21、DeepSeek Harness 1.0.25、Hermes Agent 1.0.13、WorkSwarm 1.0.19。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">Security Scan Suite 升级至 1.0.2</div>
+                  <div class="cl-d">新增代码扫描工具及 <code>job-env-verifier-audit-spec</code> 技能，用户可通过 AI Shell 对话轻松扫描指定目标并生成扫描报告。</div>
+                </li>
+                </ul>
+              </div>
+              <div class="cl-cat">
+                <div class="cl-cat-h">Bug 修复</div>
+                <ul class="cl-list">
+                <li>
+                  <span class="cl-tag">文件管理</span><div class="cl-t">侧边栏下载与预览文件分别限速</div>
+                  <div class="cl-d">默认各限速 1MB/s，避免占用隧道带宽导致其他接口响应超时。</div>
+                </li>
+                </ul>
+              </div>
+            </div>
+          </div>
           <div class="cl-month" data-month="2026-11" id="cl-v2026-11">
             <h3 class="cl-month-h">2026年11月</h3>
             <div class="cl-ver" data-version="v1.30.0">
@@ -3109,6 +3149,7 @@ select status, count(*) as cnt, sum(amount) as total from orders group by status
         </div>
         </div>
         <aside class="cl-rail" id="cl-rail">
+          <a href="#changelog" data-target="cl-v2026-12">2026年12月</a>
           <a href="#changelog" data-target="cl-v2026-11">2026年11月</a>
           <a href="#changelog" data-target="cl-v2026-10" class="active">2026年10月</a>
         </aside>
