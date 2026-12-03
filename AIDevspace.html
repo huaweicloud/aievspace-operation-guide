@@ -2040,6 +2040,43 @@ select status, count(*) as cnt, sum(amount) as total from orders group by status
            <!-- CHANGELOG:START -->
           <div class="cl-month" data-month="2026-12" id="cl-v2026-12">
             <h3 class="cl-month-h">2026年12月</h3>
+            <div class="cl-ver" data-version="v1.32.0">
+              <div class="cl-month-date">2026-12-03 · v1.32.0</div>
+              <div class="cl-cat">
+                <div class="cl-cat-h">特性更新</div>
+                <ul class="cl-list">
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">CodeArts、WorkSwarm、vod-devkit 版本升级</div>
+                  <div class="cl-d">优化其 skill，解决用户在对话中提交反馈时产品归属不明确的问题。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">优化 Archify skill 交付产物规则</div>
+                  <div class="cl-d">交付产物统一规范，并存放到会话对应工作目录下的文件夹中；点击交付链接可直接预览，并附带友好提示。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">自定义作业环境支持强制升级</div>
+                  <div class="cl-d">运行中、已停止、异常等状态的作业环境均可执行升级操作。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">资源管理器</span><div class="cl-t">多格式文件默认打开预览页面</div>
+                  <div class="cl-d">打开 html、md、drawio 等文件时默认进入预览，并为预览页面新增写入剪贴板和下载的权限。</div>
+                </li>
+                </ul>
+              </div>
+              <div class="cl-cat">
+                <div class="cl-cat-h">Bug 修复</div>
+                <ul class="cl-list">
+                <li>
+                  <span class="cl-tag">AIShell</span><div class="cl-t">统一主工作区与沙箱文件链接打开方式</div>
+                  <div class="cl-d">点击会话中输出的跳转链接，可直接预览此文件，并在资源管理器中跳转至相应的工作目录。</div>
+                </li>
+                <li>
+                  <span class="cl-tag">环境管理</span><div class="cl-t">EduSwarm、Hermes 版本升级</div>
+                  <div class="cl-d">修复原生制品前端代码中写死的 5173 端口，替换为与平台模板一致的端口。</div>
+                </li>
+                </ul>
+              </div>
+            </div>
             <div class="cl-ver" data-version="v1.31.0">
               <div class="cl-month-date">2026-12-01 · v1.31.0</div>
               <div class="cl-cat">
